@@ -1,0 +1,13 @@
+### 
+
+@HOST = http://localhost:{{PORT}}
+
+
+### healt GET
+
+GET {{HOST}}/v1/healthz HTTP/1.1
+
+
+### ERROR
+
+GET {{HOST}}/v1/err HTTP/1.1
