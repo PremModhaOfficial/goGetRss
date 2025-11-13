@@ -1,2 +1,4 @@
 .env
 rssagg
+.mcp/chroma_data/chroma.sqlite3
+.mcp/chroma_data
